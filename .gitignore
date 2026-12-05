@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+dist-standalone/
+.standalone-tmp/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example

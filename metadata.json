@@ -1,0 +1,6 @@
+{
+  "name": "Monitor Cloud Italia",
+  "description": "Monitoraggio in tempo reale dei disservizi Google Cloud nelle region europe-west12 (Torino) ed europe-west8 (Milano) con notifiche email via Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
